@@ -1,0 +1,12 @@
+torch
+torchvision
+timm
+einops
+albumentations
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+imutils
+tqdm
